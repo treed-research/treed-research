@@ -12,7 +12,7 @@ My MSc dissertation: does fine-tuning an AI language model make it less safe, ev
 
 - Fine-tuned 8 open-weight models on 4 datasets, giving 32 new versions to compare with the originals
 - Tested their safety across 12,800 responses using HarmBench
-- Safety got worse in a minority of cases, mainly after training on general instruction data
+- Safety got clearly worse in 4 of 32 cases, and the two biggest drops came from general instruction data
 - Defensive cyber security data mostly reduced attack success
 
 **Built with:** Python, PyTorch, Hugging Face, Slurm
